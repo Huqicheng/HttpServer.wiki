@@ -3,6 +3,7 @@ Database(MySQL)
 2. run the sql file(projectm.sql) in the resource folder of ProjectManagerAPP
  
 Http Server(Tomcat)
+
 Clone this repo to your machine, and import an existing project to workspace of Eclipse(J2ee version).
 
 If you haven't installed a J2EE version Eclipse or Tomcat7, or you cannot deploy projects to Tomcat, please ask Yehe for help.
