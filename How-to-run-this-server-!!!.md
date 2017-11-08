@@ -12,4 +12,4 @@ If your version of JRE is 8 instead of 7, you must build the path of this projec
 
 Finally, run the project on Tomcat server.
 
-For the APP, you should set your server IP address as 10.0.0.2 (in the file com.example.huqicheng.config.Config)if you run your sever and your app on the same machine, or you should set your server IP address as the real ip in your Local Area Network.
+For the APP, you should set your server IP address as 10.0.2.2 (in the file com.example.huqicheng.config.Config)if you run your sever and your app on the same machine, or you should set your server IP address as the real ip in your Local Area Network.
